@@ -34,4 +34,10 @@ Dự án này là một giải pháp tự động hóa giúp đồng bộ hóa d
 
 ---
 
+## 📬 Liên hệ (Contact)
+- **Email:** buiquanghuy352k5@gmail.com
+- **GitHub:** [@huybuivibecode](https://github.com/huybuivibecode)
+
+---
+
 *📝 Note: Mã nguồn chi tiết (Source code) và Token bảo mật được lưu trữ trong một Private Repository riêng biệt nhằm bảo vệ tính nguyên vẹn của dữ liệu và quyền riêng tư theo chính sách bảo mật.*
